@@ -14,8 +14,10 @@ Bot commands:
 
 /nomleaderboard: see the top 5 eaten users
 
+/donatejeff: donate a jeff picture to be added to the images that can be displayed when /jeff is used
+
 /about: about the bot
 
 /ping: get ping from user to bot
 
-/donatejeff: donate a jeff picture to be added to the images that can be displayed when /jeff is used
+/status: get status of bot and last update notes
