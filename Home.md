@@ -16,6 +16,8 @@ Bot commands:
 
 /donatejeff: donate a jeff picture to be added to the images that can be displayed when /jeff is used
 
+/daily: claim your daily! (full features will be implemented in the future, but for now all you can do is claim dailies)
+
 /about: about the bot
 
 /ping: get ping from user to bot
