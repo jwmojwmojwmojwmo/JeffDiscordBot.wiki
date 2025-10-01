@@ -5,9 +5,13 @@ Jeff Bot is a Discord bot made for love out of Jeff the Landshark, who might jus
 
 Features include:
 Random Jeff pics whenever you want!
+
 Talk to Jeff!
+
 Eat people with Jeff, with a leaderboard feature to see who has been eaten the most!
+
 Someone wronged you? Someone helped you out? Spit or bubble them with Jeff to make them lose or gain reputation! Highest reputation users also show up on the leaderboard!
+
 And much more coming soon! This bot is constantly being developed, and new features are always in production! If you have any suggestions, make a post in the Discussions tab of this repository!
 
 Full bot commands:
