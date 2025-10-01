@@ -1,5 +1,5 @@
 Welcome to the JeffDiscordBot Wiki!
-Here just for the invite link? See: luwu.pythonanywhere.com
+Here just for the invite link? See: https://luwu.pythonanywhere.com/
 
 Jeff Bot is a Discord bot made for love out of Jeff the Landshark, who might just be the cutest character ever. If you don't have a heart and don't like Jeff, this is probably not the bot for you. But you can do some real fun things with him!
 
