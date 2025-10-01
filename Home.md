@@ -1,25 +1,28 @@
-Welcome to the JeffDiscordBot wiki!
+Welcome to the JeffDiscordBot Wiki!
+Here just for the invite link? See: luwu.pythonanywhere.com
 
-There's not much you need to know...
+Jeff Bot is a Discord bot made for love out of Jeff the Landshark, who might just be the cutest character ever. If you don't have a heart and don't like Jeff, this is probably not the bot for you. But you can do some real fun things with him!
 
-Bot commands:
+Features include:
+Random Jeff pics whenever you want!
+Talk to Jeff!
+Eat people with Jeff, with a leaderboard feature to see who has been eaten the most!
+Someone wronged you? Someone helped you out? Spit or bubble them with Jeff to make them lose or gain reputation! Highest reputation users also show up on the leaderboard!
+And much more coming soon! This bot is constantly being developed, and new features are always in production! If you have any suggestions, make a post in the Discussions tab of this repository!
 
+Full bot commands:
+Fun:
 /jeff: gives random image of Jeff
-
 /jeffspeak: say something to Jeff and he will respond
-
 /jeffnom: eat a chosen user
-
-/nomcount: see how many times a chosen user has been eaten
-
-/nomleaderboard: see the top 5 eaten users
-
 /donatejeff: donate a jeff picture to be added to the images that can be displayed when /jeff is used
-
-/daily: claim your daily! (full features will be implemented in the future, but for now all you can do is claim dailies)
-
+Stats:
+/stats: see stats of a chosen user
+/leaderboard: see the top 5 users of a chosen stat
+/bubble: use energy to give the chosen user some reputation
+/spit: use energy to make the chosen user lose some reputation
+/daily: claim your daily to receive energy
+Utility:
 /about: about the bot
-
 /ping: get ping from user to bot
-
 /status: get status of bot and last update notes
