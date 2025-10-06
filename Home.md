@@ -27,6 +27,10 @@ Fun:
 
 /donatejeff: donate a jeff picture to be added to the images that can be displayed when /jeff is used
 
+/play highlow: play a game of highlow with Jeff by guessing if the number he's thinking of is lower, the same, or higher than the given number, and win energy!
+
+/play blackjack: play a game of blackjack with Jeff! You have to bet reputation to play at his table...good luck!
+
 Stats:
 
 /stats: see stats of a chosen user
