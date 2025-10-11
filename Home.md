@@ -15,7 +15,7 @@ Someone wronged you? Someone helped you out? Spit or bubble them with Jeff to ma
 
 And much more coming soon! This bot is constantly being developed, and new features are always in production! If you have any suggestions, make a post in the Discussions tab of this repository!
 
-**Full bot commands:**
+_**Full bot commands:**_
 
 Fun:
 
@@ -50,4 +50,6 @@ Utility:
 /ping: get ping from user to bot
 
 /status: get status of bot and last update notes
+
+/settings: manage user-specific settings and delete/request user information stored by Jeff Bot
 
