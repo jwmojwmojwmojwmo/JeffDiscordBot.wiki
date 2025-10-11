@@ -1,10 +1,12 @@
-Welcome to the JeffDiscordBot Wiki!
+# Welcome to the JeffDiscordBot Wiki!
+
 Top.gg: https://top.gg/bot/1403391763510464663
+
 Our Website: https://luwu.pythonanywhere.com/ (the website is a work in progress)
 
 Jeff Bot is a Discord bot made for love out of Jeff the Landshark, who might just be the cutest character ever. If you don't have a heart and don't like Jeff, this is probably not the bot for you. But you can do some real fun things with him!
 
-**Features include:**
+## **Features include:**
 
 Random Jeff pics whenever you want!
 
@@ -16,9 +18,9 @@ Someone wronged you? Someone helped you out? Spit or bubble them with Jeff to ma
 
 And much more coming soon! This bot is constantly being developed, and new features are always in production! If you have any suggestions, make a post in the Discussions tab of this repository!
 
-_**Full bot commands:**_
+## **Full List of Bot Commands**
 
-Fun:
+### **Fun:**
 
 /jeff: gives random image of Jeff
 
@@ -32,7 +34,7 @@ Fun:
 
 /play blackjack [bet]: play a game of blackjack with Jeff! You have to bet reputation to play at his table...good luck!
 
-Stats:
+### **Stats:**
 
 /stats [user] [stat_type]: see a chosen user's stats, or choose a specific stat to display
 
@@ -44,7 +46,7 @@ Stats:
 
 /daily: claim your daily to receive energy
 
-Utility:
+### **Utility:**
 
 /about: about the bot
 
