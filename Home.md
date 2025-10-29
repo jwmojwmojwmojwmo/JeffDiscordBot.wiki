@@ -24,15 +24,17 @@ And much more coming soon! This bot is constantly being developed, and new featu
 
 /jeff: gives random image of Jeff
 
-/jeffspeak [phrase]: say something to Jeff and he will respond
+/speak [phrase]: say something to Jeff and he will respond
 
-/jeffnom [user]: eat a chosen user
+/nom [user]: eat a chosen user
 
 /donatejeff [picture]: donate a jeff picture to be added to the images that can be displayed when /jeff is used, pending approval
 
 /play highlow: play a game of highlow with Jeff by guessing if the number he's thinking of is lower, the same, or higher than the given number, and win energy!
 
 /play blackjack [bet]: play a game of blackjack with Jeff! You have to bet reputation to play at his table...good luck!
+
+/gift [amount]: gift some energy to a someone else. Beware though, Jeff is collecting tax...
 
 ### **Stats:**
 
@@ -55,4 +57,6 @@ And much more coming soon! This bot is constantly being developed, and new featu
 /status: get status of bot and last update notes
 
 /settings: manage user-specific settings and delete/request user information stored by Jeff Bot
+
+/donatesuggestions [suggestion]: suggest anything to the developer. All suggestions are reviewed and may show up in future updates.
 
